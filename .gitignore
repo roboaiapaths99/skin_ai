@@ -9,3 +9,16 @@ env/
 build/
 develop-eggs/
 dist/
+.env/
+*.egg-info
+.installed.cfg
+*.egg
+*.log
+.idea/
+*.vscode/
+
+.env
+venv/
+.venv/
+__pycache__/
+.env
